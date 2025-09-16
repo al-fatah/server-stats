@@ -13,5 +13,3 @@ A simple Bash script (`server-stats.sh`) to display basic server performance met
 ```bash
 chmod +x server-stats.sh
 ./server-stats.sh
-
-https://roadmap.sh/projects/server-stats
